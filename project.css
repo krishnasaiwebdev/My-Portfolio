@@ -89,6 +89,21 @@ html,body{
     transform: translateY(-3px);
 }
 
+.back-btn{
+    width: 100px;
+    padding: 20px;
+    margin: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #477cf0;
+    margin-bottom: 100px;
+    border: none;
+    cursor: pointer;
+}
+.back-btn:hover{
+    background-color: red;
+}
+
 /* Responsive */
 @media (max-width: 700px) {
     .projects-container {

@@ -136,7 +136,20 @@ html,body{
 .contact-form button:hover {
     background: white;
 }
-
+.back-btn{
+    width: 100px;
+    padding: 20px;
+    margin: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #477cf0;
+    margin-bottom: 100px;
+    border: none;
+    cursor: pointer;
+}
+.back-btn:hover{
+    background-color: red;
+}
 /* Mobile Responsive */
 
 @media (max-width: 750px) {
